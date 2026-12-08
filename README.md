@@ -1,6 +1,6 @@
 ![BT Kitty](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — BT Kitty v1.5.1 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — BT Kitty v1.5.1 (`https://isoftonweb.in/r/bt-kitty-pro`)**](https://isoftonweb.in/r/bt-kitty-pro)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -90,3 +90,8 @@ bt-kitty-pro/
 ## Search Tags & Related Queries
 
 `bt kitty pro` · `bt kitty pro` · `bt kitty pro v1.5.1` · `bt kitty pro windows 11` · `bt kitty pro x64` · `bt kitty pro download` · `bt kitty pro github` · `bt kitty pro 2026` · `bt kitty pro portable` · `bt kitty pro setup` · `bt kitty pro config` · `bt kitty pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`bt kitty cheat` · `bt kitty cheats` · `bt kitty trainer` · `bt kitty hack` · `bt kitty esp` · `bt kitty aimbot` · `bt kitty wallhack` · `bt kitty mod menu` · `bt kitty mod` · `bt kitty script` · `bt kitty free download` · `bt kitty 2026`
